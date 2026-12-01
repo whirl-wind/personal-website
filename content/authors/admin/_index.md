@@ -14,18 +14,20 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: PhD student in Computer Science
+# role: PhD student in Computer Science
+role: Research Engineer
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: UC Davis
-    url: https://www.ucdavis.edu/
+  # - name: UC Davis
+  #   url: https://www.ucdavis.edu/
+  - name: Epic Games
+    url: https://www.epicgames.com/site/home
 
 avatar_filename: avatar.png
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include computer graphics, digital fabrication,
-  inverse problems and physical simulation.
+bio: My research focuses on computer graphics, physical simulation, inverse design, computational fabrication, and animation retargeting
 
 # Interests to show in About widget
 interests:
@@ -39,7 +41,7 @@ education:
   courses:
     - course: PhD in Computer Science
       institution: University of California, Davis
-      year: 2021 - 
+      year: 2021 - 2026
     - course: BS in Applied Mathematics
       institution: University of Science and Technology of China
       year: 2017 - 2021
@@ -73,10 +75,9 @@ highlight_name: true
 
 link: https://zhanzhangzz.com/
 ---
-I am a fifth-year PhD student in the Computer Science department at the University of California, Davis. I feel very fortunate to be co-advised by Prof. [Joseph Teran](https://www.math.ucdavis.edu/~jteran/) and Prof. [Julian Panetta](https://julianpanetta.com/).
 
-My research interests lie in digital fabrication, physical simulation, animation retargeting, and geometry processing for computer graphics. I am also exploring how data-driven methods can be leveraged to enhance the efficiency and robustness of traditional graphics techniques.
-Currently, I am working on research related to learning-based animation retargeting for characters with varying body shapes and props interaction.
+I am a Research Engineer at Epic Games, working on computer graphics and character animation, with a particular focus on physics-based and learning-based motion retargeting.
 
-Before joining UC Davis, I double majored in Mathematics and Computer Science at the University of Science and Technology of China. I was glad to be supervised by Prof. [Ligang Liu](http://staff.ustc.edu.cn/~lgliu/) and Prof. [Xiaoming Fu](https://ustc-gcl-f.github.io/) in Graphics & Geometric Computing Laboratory.
-{style="text-align: justify;"}
+My research interests span physical simulation, inverse design, computational fabrication, and animation retargeting. I am particularly passionate about inverse design problems, especially the design and optimization of microstructures with tailored mechanical properties. I am also interested in advancing motion retargeting techniques for both games and humanoid robotics. More recently, I have become interested in exploring how machine learning can enhance traditional computer graphics methods, particularly in physics-based simulation. Currently, I am working on research related to learning-based animation retargeting for characters with varying body shapes and props interaction.
+
+I received my Ph.D. in Computer Science from the University of California, Davis, where I was fortunate to be co-advised by Prof. Prof. [Joseph Teran](https://www.math.ucdavis.edu/~jteran/) and Prof. [Julian Panetta](https://julianpanetta.com/). Before joining UC Davis, I double majored in Mathematics and Computer Science at the University of Science and Technology of China, where I worked with Prof. [Ligang Liu](http://staff.ustc.edu.cn/~lgliu/) and Prof. [Xiaoming Fu](https://ustc-gcl-f.github.io/).

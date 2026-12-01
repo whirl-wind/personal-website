@@ -2,11 +2,11 @@
 title: Position-Based Nonlinear Gauss-Seidel for Quasistatic Hyperelasticity
 
 authors:
-  - Yizhou Chen
+  - YizhouChen
   - YushanHan
   - JingyuChen
   - zz 
-  - Alex Mcadams
+  - AlexMcadams
   - Joey
 
 # Publication type.
@@ -72,3 +72,7 @@ slides: ""
 <!-- {{% callout note %}}
 Click the _Cite_ button above to demo the feature to enable visitors to import publication metadata into their reference management software.
 {{% /callout %}} -->
+
+## BibTeX
+
+{{< bibtex >}}

@@ -1,0 +1,59 @@
+.article-container {
+    max-width: 1200px !important;
+}
+
+/* Featured image wrapper */
+.featured-image-wrapper {
+    max-width: 1200px !important;
+    max-height: none !important;
+    height: auto !important;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Featured image */
+.featured-image {
+    width: 100%;
+    height: auto !important;
+    display: block;
+}
+
+/* Mobile layout */
+@media (max-width: 767.98px) {
+    .article-container,
+    .featured-image-wrapper {
+        max-width: 100% !important;
+    }
+}
+
+/* Widen the publication list on desktop */
+@media (min-width: 992px) {
+    #publication .col-lg-4 {
+        flex: 0 0 25% !important;
+        max-width: 25% !important;
+    }
+
+    #publication .col-lg-8 {
+        flex: 0 0 75% !important;
+        max-width: 75% !important;
+    }
+}
+
+#publication .media img {
+    width: 150px;
+    height: auto;
+}
+
+.article-style h2 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.article-style h3 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}

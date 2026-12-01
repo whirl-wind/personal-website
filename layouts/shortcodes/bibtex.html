@@ -1,0 +1,5 @@
+{{- with .Page.Resources.GetMatch "cite.bib" -}}
+  {{- $bib := .Content -}}
+  {{- $bib = replaceRE `(?mi)^[ \t]*(abstract|keywords|isbn|address|publisher|url|location|series|numpages)[ \t]*=.*\n?` "" $bib -}}
+  <pre class="bibtex-block"><code class="language-bibtex">{{ trim $bib " \r\n\t" }}</code></pre>
+{{- end -}}
