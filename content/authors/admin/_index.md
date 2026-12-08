@@ -22,7 +22,7 @@ organizations:
   # - name: UC Davis
   #   url: https://www.ucdavis.edu/
   - name: Epic Games
-    url: https://www.epicgames.com/site/home
+    url: https://www.unrealengine.com/research
 
 avatar_filename: avatar.png
 
